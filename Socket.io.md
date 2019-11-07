@@ -15,6 +15,7 @@ Some examples of real-time applications are −
 •	Push Notifications − When someone tags you in a picture on Facebook, you receive a notification instantly.
 •	Collaboration Applications − Apps like google docs, which allow multiple people to update same documents simultaneously and apply changes to all people's instances.
 •	Online Gaming − Games like Counter Strike, Call of Duty, etc., are also some examples of real-time applications.
+
 ```js
 var app = require('express')();
 var http = require('http').Server(app);
@@ -42,3 +43,7 @@ http.listen(3000, function() {
 });
 ```
 
+## Bookmark
+* [Socket.io Server API](https://socket.io/docs/server-api)
+* [Socket.io Client API](https://socket.io/docs/client-api)
+* [Client Tool](https://amritb.github.io/socketio-client-tool/)
