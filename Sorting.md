@@ -43,7 +43,11 @@ Quadratic Formula
 
 ??? Math markdown???
 
-T(n) = aT(n/b) + O(n^d)
+### Master Theorem
+
+![Master Theorem](assets/Master-Theorem.png)
+
+- T(n) = aT(n/b) + O(n^d)
 
 O(n lg n)
 
