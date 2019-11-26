@@ -57,6 +57,32 @@ O(n lg n)
 Book: Cormen Algorithms
 https://www.amazon.com/Introduction-Algorithms-3rd-MIT-Press/dp/0262033844
 
+## Quick Sort
+
+### Algorithm
+
+- Recursively
+  - Pick a pivot value in the given range
+  - Compare each number in the range to the pivot and move to left or right of the pivot accordingly.
+  - Call recursively on the range to the left and the range on the right.
+
+
+- implement by splitting the range two ways or three ways
+  - two ways
+    - lower
+    - equal or higher
+  - three ways
+    - lower
+    - equal (leave in place)
+    - higher
+- use variables
+  - i
+  - fh = first high
+
+
+
+---
+
 This math is inline $`a^2+b^2=c^2`$.
 
 This is on a separate line
@@ -64,3 +90,4 @@ This is on a separate line
 ```math
 a^2+b^2=c^2
 ```
+
