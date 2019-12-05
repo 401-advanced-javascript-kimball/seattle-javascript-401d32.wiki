@@ -1,6 +1,5 @@
 # RBAC
 
-
 ## DEFINITION OF ROLE-BASED ACCESS CONTROL (RBAC)
 
 From [https://digitalguardian.com/blog/what-role-based-access-control-rbac-examples-benefits-and-more](https://digitalguardian.com/blog/what-role-based-access-control-rbac-examples-benefits-and-more
@@ -23,7 +22,7 @@ From [https://digitalguardian.com/blog/what-role-based-access-control-rbac-examp
 >
 >By adding a user to a role group, the user has access to all the roles in that group. If they are removed, access becomes restricted. Users may also be assigned to multiple groups in the event they need temporary access to certain data or programs and then removed once the project is complete.
 
-
 ## Bookmark
+
 * [react-cookies component](https://www.npmjs.com/package/react-cookies)
 * [react-cookie library](https://www.npmjs.com/package/react-cookie)
