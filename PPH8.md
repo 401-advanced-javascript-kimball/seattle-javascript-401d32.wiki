@@ -17,10 +17,16 @@ From Eventbrite posting...
 https://golang.org/
 >Go is an open source programming language that makes it easy to build simple, reliable, and efficient software.
 
+--------------
 
-Who was the speaker(s) and what company or companies were they from? What was the topic of the talk?
-Code Fellows alumni Kat Cosgrove of JFrog spoke about her current job as a developer advocate.
-Share 1 or 2 ways the speaker’s information will change your approach to your career transition.
-She worked here as a TA for several months. She described it as a great way to gain confidence while looking for a job as well as experience in debugging and talking to people about programming.
-Do you have any other key take-aways, or observations about this Partner Power Hour?
-Although the developer advocate role sounds interesting, I doubt it would be my personal preference.
+**1. Who was the speaker(s) and what company or companies were they from? What was the topic of the talk?**
+  
+  - Code Fellows alumni Kat Cosgrove of JFrog spoke about her current job as a developer advocate.
+
+**2. Share 1 or 2 ways the speaker’s information will change your approach to your career transition.**
+  
+  - She worked here as a TA for several months. She described it as a great way to gain confidence while looking for a job as well as experience in debugging and talking to people about programming.
+
+**3. Do you have any other key take-aways, or observations about this Partner Power Hour?**
+
+  - Although the developer advocate role sounds interesting, I doubt it would be my personal preference.
