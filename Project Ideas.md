@@ -1,6 +1,6 @@
 # 401 Final Project Ideas
 
-## Want to do D3 or related Mike Bostock library.
+## Want to do D3 or related Mike Bostock library.  (only if practicle)
 
 - D3.js
 - GeoJSON
@@ -17,3 +17,4 @@
   - Would like to implement in typescript if it is staight-forward enough
 
 SQRL Authentication as additional alternative auth
+
