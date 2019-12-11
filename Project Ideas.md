@@ -12,7 +12,7 @@ https://data.seattle.gov/
 
 [google for APIs](https://www.google.com/search?rlz=1C1CHBF_enUS773US773&sxsrf=ACYBGNQBNBO4D2GCTfUxw_NUN6LrvnD5Hg%3A1576084248501&ei=GCPxXc6ZHrHl9APBhoDwAw&q=open+API+data+seatle&oq=open+API+data+seatle&gs_l=psy-ab.3...5364.6362..6963...0.2..0.153.444.1j3......0....1..gws-wiz.......0i71j33i10.HgTZPyJ5rwA&ved=0ahUKEwjOhZKui67mAhWxMn0KHUEDAD4Q4dUDCAs&uact=5)
 
-## Wanted to do D3 or related Mike Bostock library
+## Wanted to do D3 or related Mike Bostock library (but probably should not)
 
 Emily recommended against this since D3 takes months to learn but an easy alternative is Victory.
 
